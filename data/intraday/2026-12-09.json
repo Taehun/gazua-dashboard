@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-09",
+ "snapshots": [
+  {
+   "ts": "2026-12-09T16:47:08+09:00",
+   "value": 78500947,
+   "cash": 21231822,
+   "benchmark": 808.73,
+   "market_status": "CLOSE",
+   "positions": [
+    {
+     "ticker": "069500",
+     "qty": 147,
+     "price": 82025
+    },
+    {
+     "ticker": "166400",
+     "qty": 662,
+     "price": 19625
+    },
+    {
+     "ticker": "459580",
+     "qty": 30,
+     "price": 1073990
+    }
+   ]
+  }
+ ]
+}
