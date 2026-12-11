@@ -19,6 +19,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans
 h1{font-size:clamp(28px,4.2vw,46px);line-height:1.08;margin:6px 0 12px;text-wrap:balance;font-weight:700}
 h2{font-size:22px;margin:0 0 6px}
 .lead{color:var(--mut);max-width:70ch;margin:0}
+.oldlink{font-size:13px;color:var(--mut);margin-left:10px;display:inline-flex;align-items:center;min-height:44px}.oldlink:hover{color:var(--ink)}
 .tag{display:inline-block;font-size:13px;color:var(--warn);border:1px solid var(--warn);border-radius:999px;padding:2px 10px}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0 18px}
 .k{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
@@ -56,7 +57,7 @@ details summary:focus-visible,button:focus-visible{outline:2px solid var(--warn)
 @media(prefers-reduced-motion:no-preference){.ln{stroke-dasharray:3000;stroke-dashoffset:3000;animation:d 1.6s ease-out forwards}@keyframes d{to{stroke-dashoffset:0}}}
 </style></head><body>
 <header class="band">
-<span class="tag">운용 종료 · 아카이브</span>
+<span class="tag">운용 종료 · 아카이브</span> <a class="oldlink" href="../dashboard.html">이전 대시보드 보기 →</a>
 <h1>가즈아 모의투자, 1억 원으로 시작해 −15.0%에서 멈췄습니다</h1>
 <p class="lead">2026년 6월 8일부터 KIS 모의투자 계좌로 운용한 한국 주식 레짐 기반 AI 매매 에이전트의 기록입니다. 9월 10일부터 주문이 체결되지 않았고, 10월 9일이 브로커 잔고로 확인된 마지막 평가액입니다. 이 페이지의 모든 숫자는 gazua-dashboard 저장소에 에이전트가 기록한 데이터에서 계산했습니다.</p>
 <div class="kpis" id="kpis"></div>

@@ -8,7 +8,8 @@
 ## 구조
 
 ```
-index.html            # 단일 페이지 대시보드
+index.html            # 운용 아카이브 (2026.06–10, 사이트 첫 화면)
+dashboard.html        # 기존 단일 페이지 대시보드
 assets/style.css      # "야간 트레이딩 데스크" 테마 (다크, 한국 증시 컨벤션: 상승=적)
 assets/app.js         # 수제 SVG 차트 + 렌더링 (vanilla JS)
 data/
